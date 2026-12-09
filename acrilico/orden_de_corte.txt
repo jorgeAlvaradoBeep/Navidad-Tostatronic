@@ -1,0 +1,45 @@
+ORDEN DE CORTE LÁSER — PLACA DE ACRÍLICO PARA PANTALLA LED
+PRELIMINAR — NO ENVIAR A CORTE hasta confirmar medidas
+
+Archivos adjuntos:
+  - pantalla_acrilico_2000x1020.dxf  (DXF R2000, unidades mm, escala 1:1, capa "CORTE")
+  - pantalla_acrilico_2000x1020.svg  (mismo corte en mm, por si usan CorelDRAW)
+  - plano_acrilico.pdf / .png  (plano acotado de referencia)
+
+Material:      acrílico CAST (colado), espesor 6.0 mm
+Color:         humo / negro (de preferencia). Si no hay, transparente.
+Cantidad:      1 pieza
+Medida:        2000 x 1020 mm, esquinas redondeadas R5
+
+Cortes (todos en la capa CORTE, todo es corte pasante, no hay grabado):
+  - 1 contorno exterior 2000 x 1020 mm
+  - 72 barrenos redondos de Ø 3.6 mm
+  - 12 ranuras alargadas (oblongas) de 60 x 6.5 mm
+  Total: 85 contornos cerrados.
+
+Tolerancias:
+  - Generales: ±0.5 mm
+  - Barrenos y ranuras: ±0.2 mm (diámetro/ancho y posición)
+
+Acabado:
+  - Dejar la película protectora en ambas caras.
+  - Cantos pulidos a flama: opcional (cotizar aparte, por favor).
+
+Por favor:
+  - Confirmen que el archivo abre a 2000 x 1020 mm (escala 1:1, milímetros) antes de cortar.
+  - Si la capa REFERENCIA_NO_CORTAR aparece en su programa, NO se corta.
+  - Avísenme si el corte necesita compensación de rayo (kerf); las medidas del archivo son las finales.
+
+Gracias.
+
+-----------------------------------------------------------------------
+NOTAS INTERNAS (no enviar al taller)
+  - Abrazadera inferior con R = 900: ranuras en y = 918 y 986 (separación 68 mm),
+    tornillo superior 25.5 mm arriba de la cara sup. del tubo, inferior 9.5 mm abajo
+    de la cara inf. del tubo.
+  - Medidas pendientes: (a) R; (b) medida y orientación del tubo inferior;
+    (c) separación entre barrotes y postes intermedios.
+  - Las tiras miden 2000 mm = ancho de la placa: no hay margen para conectores ni
+    soldaduras en los extremos. Para dejar 20 mm por lado la placa debería medir
+    2040 mm de ancho (no se cambió).
+  - El cableado va por los bordes de la placa; no hay barrenos para cables.
