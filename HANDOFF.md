@@ -95,7 +95,14 @@ python blender/glow.py render/noche_calle.png render/noche_calle.jpg [ganancia]
 2. **(b)** Medida y orientación del tubo inferior (se supuso 32 mm de alto).
 3. **(c)** Separación entre barrotes verticales y postes intermedios (se supuso barrote 12 mm, paso ~125 mm).
 4. **(d)** ¿Ensanchar la placa a 2040 mm para dejar 20 mm por lado para conectores/soldaduras de las tiras? (hoy tira = 2000 mm = ancho de placa, sin margen).
-5. **(e)** Resultado de la prueba de impresión: altura de las pestañas que retienen la tira (peine y clip) y ajuste de la abrazadera en el PTR.
+5. ~~**(e)** Resultado de la prueba de impresión~~ — 2026-12-10: Jorge reporta que la placa de prueba "quedó perfecta" (PLA negro).
+
+**Clips de muro (2026-12-10):** el montaje aprobado tiene 33 tiras colgantes → 1 clip por tira en el extremo superior (la tira cuelga al aire) = 33; se laminó una cama de 36 (3 de repuesto), rejilla 9 x 4, PLA, 4 h 20 min, 117.6 g, en `Impresiones 3D\Trabajos\2026\Diciembre\10\1\impresion\placa_1.gcode.3mf`. Caben hasta ~55 por cama. Enviada a la A1 con la ranura A2 y quedó en pausa en la capa 0 por error de alimentación de filamento (HMS 1200-8006, el mismo de ayer en A2); pendiente de que Jorge la destrabe o la reenvíe con otra ranura.
+
+**Medidas dadas por Jorge el 2026-12-10** (guía: `render/medidas_pendientes.jpg`; faltan A/R, C2 centro a centro, D postes, E1 largo libre):
+- (B) El tubo inferior es igual al pasamanos (PTR 32 x 51).
+- (E2) El tubo inferior está prácticamente pegado al piso → la abrazadera actual NO sirve abajo (su ceja inferior necesita ~35 mm libres bajo el tubo), y con barandal de 1.02 m R sería ~988 mm (> 900): la placa quizá ni alcance el tubo inferior.
+- (C1) Los barrotes miden 32 mm de ancho (el mismo PTR "volteado"), no 12 mm como se supuso. Por confirmar: 32 de frente x 51 de fondo. Si es así, la misma abrazadera girada 90° abraza un barrote (tornillos a 68 mm en horizontal) y sirve como sujeción inferior.
 
 ## 6. Siguientes pasos
 
